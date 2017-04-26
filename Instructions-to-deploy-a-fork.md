@@ -20,7 +20,7 @@ Here's my favorite button of the moment
 
 Pick an app name. How about pep8speaks-{yourusername} ?
 
-There are some environment variables that you need to add over there. Use the GitHub token we generated in the `GITHUB_TOKEN` field. Now [create a secret](http://passwordsgenerator.net/) and set it to `GITHUB_PAYLOAD_SECRET`. About the `OVER_HEROKU` variable, I recommend to set it to `False`. If you go through the code, you'll see that I use a database to see the list of the repositories which have configured the integration. If you need to set up a database for some purpose, the code is all yours here !
+There are some environment variables that you need to add over there. Use the GitHub token we generated in the `GITHUB_TOKEN` field. Now [create a secret](http://passwordsgenerator.net/) and set it to `GITHUB_PAYLOAD_SECRET`.
 
 # Step 4 : Configure webhooks
 
