@@ -10,7 +10,7 @@ You need to create a GitHub account for the bot. You'll later add this bot as a 
 
 # Step 2 : Generate a personal access token
 
-We need an access token of the bot to use its permissions from the command line. While logged in as the bot, go to its Settings. In the bottom left, you may see `Personal access tokens` menu. Click on the `Generate new token`. Select whatever scopes you want but we need `user` and `repo` scopes for the bot to work. Once generated, keep this token safe for about a minute. We will need it while deploying the app to Heroku.
+We need an access token of the bot to use its permissions from the command line. While logged in as the bot, go to its Settings. In the bottom left, you may see `Personal access tokens` menu. Click on the `Generate new token`. Select whatever scopes you want but we need `user`, `repo` and `gist` scopes for the bot to work. Once generated, keep this token safe for about a minute. We will need it while deploying the app to Heroku.
 
 # Step 3 : Deploy !
 
