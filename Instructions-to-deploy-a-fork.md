@@ -14,6 +14,8 @@ We need an access token of the bot to use its permissions from the command line.
 
 # Step 3 : Deploy !
 
+**Please click on `Watch` button to get notifications about new releases.**
+
 Here's my favorite button of the moment
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/OrkoHunter/pep8speaks/tree/master)
