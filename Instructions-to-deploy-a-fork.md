@@ -40,6 +40,8 @@ Congratulations on deploying your new app ! The url of the app is https://{youra
 
 Now it is important to note that your pep8speaks bot must have permissions to all the repos you want the service for. In case the Pull Request is created from a secret fork of the secret repository, the bot needs to be added to the fork too as to get the diff of the PR. The process might be a little cumbersome, but hey we don't need a server maintaining any OAuth application. Plus it's free and secure all the way.
 
-Kudos and thanks for using pep8speaks !
+Kudos and thanks for using pep8speaks!
 
  \- [@OrkoHunter](https://github.com/orkohunter)
+
+[![Say Thanks!](https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg)](https://saythanks.io/to/OrkoHunter)
