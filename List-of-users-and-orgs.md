@@ -1,26 +1,26 @@
 # Organizations
 
+1. [@pandas-dev](https://github.com/pandas-dev) **pandas** Powerful data manipulation tools for Python
+1. [@scikit-learn-contrib](https://github.com/scikit-learn-contrib) scikit-learn compatible projects
+1. [@spyder-ide](https://github.com/spyder-ide) **Spyder IDE** The Scientific Python Development Environment
+1. [@pydata](https://github.com/pydata) **Python for Data** 
+1. [@scikit-image](https://github.com/scikit-image) **Image Processing Toolbox for SciPy** 
 1. [@openSUSE](https://github.com/openSUSE) **openSUSE** Your friendly neighborhood free software project promoting the use of Linux everywhere, working as part of the worldwide community
 1. [@MycroftAI](https://github.com/MycroftAI) **Mycroft** An Open Source Artificial Intelligence for Everyone
 1. [@andela](https://github.com/andela) **Andela** Extend your team with world-class developers
 1. [@ContinuumIO](https://github.com/ContinuumIO) **Anaconda, Inc. (formerly Continuum Analytics, Inc.)** Advanced data processing, analysis, and visualization tools for Python & R.
 1. [@astropy](https://github.com/astropy) **The Astropy Project** 
-1. [@pandas-dev](https://github.com/pandas-dev) **pandas** Powerful data manipulation tools for Python
+1. [@sunpy](https://github.com/sunpy) **SunPy** 
 1. [@spacetelescope](https://github.com/spacetelescope) **Space Telescope Science Institute** STScI is operated by AURA for NASA
-1. [@scikit-learn-contrib](https://github.com/scikit-learn-contrib) scikit-learn compatible projects
-1. [@spyder-ide](https://github.com/spyder-ide) **Spyder IDE** The Scientific Python Development Environment
-1. [@pydata](https://github.com/pydata) **Python for Data** 
 1. [@QuantEcon](https://github.com/QuantEcon) **QuantEcon** Open source code for quantitative economic modeling
 1. [@tableau](https://github.com/tableau) **Tableau** On a mission to help people see and understand data. http://tableau.com
 1. [@coding-blocks](https://github.com/coding-blocks) **Coding Blocks** Tools that we use - open source for you to see and contribute :)   || Codes for old classes will be on https://github.com/coding-blocks-archives 
 1. [@FOSSEE](https://github.com/FOSSEE) **FOSSEE** 
 1. [@nipy](https://github.com/nipy) **NIPY developers** 
-1. [@scikit-image](https://github.com/scikit-image) **Image Processing Toolbox for SciPy** 
 1. [@intermine](https://github.com/intermine) **InterMine** Open source biological data warehouse developed at the University of Cambridge
 1. [@rpm-software-management](https://github.com/rpm-software-management) 
 1. [@GDGVIT](https://github.com/GDGVIT) **DSC VIT Vellore** Google Developers Group VIT
 1. [@pulp](https://github.com/pulp) 
-1. [@sunpy](https://github.com/sunpy) **SunPy** 
 1. [@kossiitkgp](https://github.com/kossiitkgp) **Kharagpur Open Source Society** 
 1. [@OpenSCAP](https://github.com/OpenSCAP) **OpenSCAP** Open Source Security Compliance Solution
 1. [@yt-project](https://github.com/yt-project) **The yt project** A toolkit for analysis and visualization of volumetric data
