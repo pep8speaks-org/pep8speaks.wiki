@@ -1,116 +1,116 @@
 # Organizations
 
-1. [@openSUSE](https://github.com/openSUSE) **openSUSE** : Your friendly neighborhood free software project promoting the use of Linux everywhere, working as part of the worldwide community
-1. [@MycroftAI](https://github.com/MycroftAI) **Mycroft** : An Open Source Artificial Intelligence for Everyone
-1. [@andela](https://github.com/andela) Andela : Extend your team with world-class developers
-1. [@ContinuumIO](https://github.com/ContinuumIO) Anaconda, Inc. (formerly Continuum Analytics, Inc.) : Advanced data processing, analysis, and visualization tools for Python & R.
-1. [@astropy](https://github.com/astropy) The Astropy Project : 
-1. [@pandas-dev](https://github.com/pandas-dev) pandas : Powerful data manipulation tools for Python
-1. [@spacetelescope](https://github.com/spacetelescope) Space Telescope Science Institute : STScI is operated by AURA for NASA
-1. [@scikit-learn-contrib](https://github.com/scikit-learn-contrib)  : scikit-learn compatible projects
-1. [@spyder-ide](https://github.com/spyder-ide) Spyder IDE : The Scientific Python Development Environment
-1. [@pydata](https://github.com/pydata) Python for Data : 
-1. [@QuantEcon](https://github.com/QuantEcon) QuantEcon : Open source code for quantitative economic modeling
-1. [@tableau](https://github.com/tableau) Tableau : On a mission to help people see and understand data. http://tableau.com
-1. [@coding-blocks](https://github.com/coding-blocks) Coding Blocks : Tools that we use - open source for you to see and contribute :)   || Codes for old classes will be on https://github.com/coding-blocks-archives 
-1. [@FOSSEE](https://github.com/FOSSEE) FOSSEE : 
-1. [@nipy](https://github.com/nipy) NIPY developers : 
-1. [@scikit-image](https://github.com/scikit-image) Image Processing Toolbox for SciPy : 
-1. [@intermine](https://github.com/intermine) InterMine : Open source biological data warehouse developed at the University of Cambridge
-1. [@rpm-software-management](https://github.com/rpm-software-management)  : 
-1. [@GDGVIT](https://github.com/GDGVIT) DSC VIT Vellore : Google Developers Group VIT
-1. [@pulp](https://github.com/pulp)  : 
-1. [@sunpy](https://github.com/sunpy) SunPy : 
-1. [@kossiitkgp](https://github.com/kossiitkgp) Kharagpur Open Source Society : 
-1. [@OpenSCAP](https://github.com/OpenSCAP) OpenSCAP : Open Source Security Compliance Solution
-1. [@yt-project](https://github.com/yt-project) The yt project : A toolkit for analysis and visualization of volumetric data
-1. [@ComplianceAsCode](https://github.com/ComplianceAsCode)  : 
-1. [@notonthehighstreet](https://github.com/notonthehighstreet) notonthehighstreet : 
-1. [@pydicom](https://github.com/pydicom) Dicom in Python : development for software, modules, and containers for dicom applications that use Python
-1. [@eth-cscs](https://github.com/eth-cscs) Swiss National Supercomputing Center (CSCS) : 
-1. [@NeuralEnsemble](https://github.com/NeuralEnsemble)  : 
-1. [@autonomio](https://github.com/autonomio) Autonomio : Machine Intelligence Workbench
-1. [@tcpcloud](https://github.com/tcpcloud) tcp cloud : 
-1. [@cesium-ml](https://github.com/cesium-ml)  : 
-1. [@ninja-ide](https://github.com/ninja-ide) ninja-ide : 
-1. [@arfc](https://github.com/arfc) Advanced Reactors and Fuel Cycles : A research group focused on modeling and simulation of advanced nuclear reactors and fuel cycles. 
-1. [@CCExtractor](https://github.com/CCExtractor) CCExtractor Development : 
-1. [@GoldenCheetah](https://github.com/GoldenCheetah) Golden Cheetah Open Source Project : 
-1. [@Code-Institute-Org](https://github.com/Code-Institute-Org) Code Institute : 
-1. [@4Quant](https://github.com/4Quant) 4Quant : From images to insight: Helping you make sense of complex imaging data
-1. [@gwastro](https://github.com/gwastro) Gravitational-wave Astronomy : Python Software for Gravitational-wave Astronomy
-1. [@Schlumberger](https://github.com/Schlumberger) Schlumberger : Schlumberger Software Technology
-1. [@PlasmaPy](https://github.com/PlasmaPy) PlasmaPy : PlasmaPy will be a community developed package for plasma physics
-1. [@gwpy](https://github.com/gwpy) GWpy : Python Software for Studying Data from Gravitational-Wave Detectors
-1. [@incf-nidash](https://github.com/incf-nidash) INCF-NIDASH : INCF Neuroimaging Data Sharing Group
-1. [@scikit-optimize](https://github.com/scikit-optimize)  : 
-1. [@OGGM](https://github.com/OGGM) Open Global Glacier Model : 
-1. [@zarr-developers](https://github.com/zarr-developers) Zarr Developers : Contributors to the Zarr open source project.
-1. [@systemslab](https://github.com/systemslab) Systems Research Lab at UC Santa Cruz : 
-1. [@yeatmanlab](https://github.com/yeatmanlab) Yeatman Lab : Brain Development & Education Lab
-1. [@CosmiQ](https://github.com/CosmiQ)  : 
-1. [@4QuantOSS](https://github.com/4QuantOSS) 4Quant Open Source : Open Source Software from 4Quant
-1. [@MPAS-Dev](https://github.com/MPAS-Dev)  : 
-1. [@cggh](https://github.com/cggh) Centre for Genomics and Global Health : 
-1. [@odlgroup](https://github.com/odlgroup) ODL Development Group : 
-1. [@boutproject](https://github.com/boutproject)  : 
-1. [@paris-saclay-cds](https://github.com/paris-saclay-cds) Paris-Saclay Center for Data Science : 
-1. [@StingraySoftware](https://github.com/StingraySoftware) Stingray : Next-generation spectral-timing software for astronomy applications and beyond.
-1. [@ActiveWebsite](https://github.com/ActiveWebsite) Booj : Be Original Or Jealous
-1. [@uwcirg](https://github.com/uwcirg) University of Washington Clinical Informatics Research Group : 
-1. [@casacore](https://github.com/casacore)  : 
-1. [@appeler](https://github.com/appeler) appeler : Making sense of names.
-1. [@rootio](https://github.com/rootio) rootio : a loosely-integrated, content-agnostic “solution stack” for peer-oriented radio networks
-1. [@ucsd-ets](https://github.com/ucsd-ets) UC San Diego ITS/Educational Technology Services : Instructional/Classroom Use
-1. [@pypr](https://github.com/pypr) Python Particle methods Research : Research group at IIT Bombay working on Particle methods
-1. [@pandas-ml](https://github.com/pandas-ml)  : 
-1. [@HTML-as-programming-language](https://github.com/HTML-as-programming-language)  : 
-1. [@NASA-Planetary-Science](https://github.com/NASA-Planetary-Science)  : 
-1. [@Komtet](https://github.com/Komtet)  : 
-1. [@phi-grib](https://github.com/phi-grib) Phi GRIB : PharmacoInformatics laboratory at GRIB (UPF)
-1. [@Spoken-tutorial](https://github.com/Spoken-tutorial)  : 
-1. [@deNBI](https://github.com/deNBI) German Network for Bioinformatics Infrastructure : 
-1. [@cms-tau-pog](https://github.com/cms-tau-pog) CMS tau ID developers : 
-1. [@Dwarf-Community](https://github.com/Dwarf-Community) Dwarf Community : The community behind Dwarf, the Discord Web Application Rendering Framework
-1. [@Geeked-Out-Solutions](https://github.com/Geeked-Out-Solutions) Geeked Out Solutions : Focusing on geeking out houses and other parts of daily lives.  Code to assist in that process.
-1. [@cta-sst-1m](https://github.com/cta-sst-1m)  : 
-1. [@Dog-Face-Development](https://github.com/Dog-Face-Development) Dog Face Development Co. : 
-1. [@popperized](https://github.com/popperized) Popperized Repos : A list of repositories that follow the popper convention.
-1. [@napari](https://github.com/napari)  : 
-1. [@workmarket](https://github.com/workmarket) WorkMarket : Your OS for work
-1. [@chestrays](https://github.com/chestrays)  : 
-1. [@geosensing](https://github.com/geosensing) Geosensing : Making it easier to collect and analyze geographically distributed data
-1. [@CiviWiki](https://github.com/CiviWiki) CiviWiki.org : 
-1. [@monashmicroimaging](https://github.com/monashmicroimaging) Monash Micro Imaging : 
-1. [@OCESS](https://github.com/OCESS) OCE Spacesim : The Ottawa-Carleton Educational Space Simulation, check out our wiki: http://wiki.spacesim.org
-1. [@astrohr](https://github.com/astrohr)  : 
-1. [@morse-talk](https://github.com/morse-talk)  : 
-1. [@fury-gl](https://github.com/fury-gl)  : 
-1. [@scikit-cycling](https://github.com/scikit-cycling)  : 
-1. [@cgq-qgc](https://github.com/cgq-qgc) Centre Géoscientifique de Québec : 
-1. [@Gravity-Spy](https://github.com/Gravity-Spy)  : 
-1. [@Daltix](https://github.com/Daltix) Daltix : Beyond Data
-1. [@uniculture](https://github.com/uniculture)  : 
-1. [@telebotter](https://github.com/telebotter) telebotter : We are a group of hobby programmers, who want to create some more or less usefull telegram bots.
-1. [@inform-health-informatics](https://github.com/inform-health-informatics) Inform Health Informatics : Project management for UCLH Critical Care
-1. [@snoringninja](https://github.com/snoringninja) Snoring Ninja : Group of friends who program things for fun.
-1. [@X-Pypeline](https://github.com/X-Pypeline)  : 
-1. [@WesternFriend](https://github.com/WesternFriend) Western Friend : Publisher for Quakers in the western U.S.
-1. [@Draup-Zinnov](https://github.com/Draup-Zinnov) Draup : Open sourced internal tools from the technology team of Draup
-1. [@DeMarcoLab](https://github.com/DeMarcoLab)  : 
-1. [@TCGGroup](https://github.com/TCGGroup)  : 
-1. [@kwoc](https://github.com/kwoc) Kharagpur Winter of Code  : 
-1. [@ping-me-website](https://github.com/ping-me-website)  : 
-1. [@KanaoReeves](https://github.com/KanaoReeves)  : 
-1. [@sdycgtgz-python](https://github.com/sdycgtgz-python)  : 
-1. [@grizli-project](https://github.com/grizli-project) grizli-project : The Grizli Project
-1. [@HackerValleyTeam](https://github.com/HackerValleyTeam)  : 
-1. [@skope-rules](https://github.com/skope-rules) skope-rules : 
-1. [@calipsa](https://github.com/calipsa) Calipsa : 
-1. [@NEI-modeling](https://github.com/NEI-modeling) Non-equilibrium ionization modeling : This organization will contain codes that will model non-equilibrium ionization plasmas.  These codes may be absorbed into another project at some point.
-1. [@DASCap](https://github.com/DASCap)  : 
-1. [@asoreco](https://github.com/asoreco) Asoreco NV : 
-1. [@nFusz](https://github.com/nFusz)  : 
+1. [@openSUSE](https://github.com/openSUSE) **openSUSE** Your friendly neighborhood free software project promoting the use of Linux everywhere, working as part of the worldwide community
+1. [@MycroftAI](https://github.com/MycroftAI) **Mycroft** An Open Source Artificial Intelligence for Everyone
+1. [@andela](https://github.com/andela) **Andela** Extend your team with world-class developers
+1. [@ContinuumIO](https://github.com/ContinuumIO) **Anaconda, Inc. (formerly Continuum Analytics, Inc.)** Advanced data processing, analysis, and visualization tools for Python & R.
+1. [@astropy](https://github.com/astropy) **The Astropy Project** 
+1. [@pandas-dev](https://github.com/pandas-dev) **pandas** Powerful data manipulation tools for Python
+1. [@spacetelescope](https://github.com/spacetelescope) **Space Telescope Science Institute** STScI is operated by AURA for NASA
+1. [@scikit-learn-contrib](https://github.com/scikit-learn-contrib) scikit-learn compatible projects
+1. [@spyder-ide](https://github.com/spyder-ide) **Spyder IDE** The Scientific Python Development Environment
+1. [@pydata](https://github.com/pydata) **Python for Data** 
+1. [@QuantEcon](https://github.com/QuantEcon) **QuantEcon** Open source code for quantitative economic modeling
+1. [@tableau](https://github.com/tableau) **Tableau** On a mission to help people see and understand data. http://tableau.com
+1. [@coding-blocks](https://github.com/coding-blocks) **Coding Blocks** Tools that we use - open source for you to see and contribute :)   || Codes for old classes will be on https://github.com/coding-blocks-archives 
+1. [@FOSSEE](https://github.com/FOSSEE) **FOSSEE** 
+1. [@nipy](https://github.com/nipy) **NIPY developers** 
+1. [@scikit-image](https://github.com/scikit-image) **Image Processing Toolbox for SciPy** 
+1. [@intermine](https://github.com/intermine) **InterMine** Open source biological data warehouse developed at the University of Cambridge
+1. [@rpm-software-management](https://github.com/rpm-software-management) 
+1. [@GDGVIT](https://github.com/GDGVIT) **DSC VIT Vellore** Google Developers Group VIT
+1. [@pulp](https://github.com/pulp) 
+1. [@sunpy](https://github.com/sunpy) **SunPy** 
+1. [@kossiitkgp](https://github.com/kossiitkgp) **Kharagpur Open Source Society** 
+1. [@OpenSCAP](https://github.com/OpenSCAP) **OpenSCAP** Open Source Security Compliance Solution
+1. [@yt-project](https://github.com/yt-project) **The yt project** A toolkit for analysis and visualization of volumetric data
+1. [@ComplianceAsCode](https://github.com/ComplianceAsCode) 
+1. [@notonthehighstreet](https://github.com/notonthehighstreet) **notonthehighstreet** 
+1. [@pydicom](https://github.com/pydicom) **Dicom in Python** development for software, modules, and containers for dicom applications that use Python
+1. [@eth-cscs](https://github.com/eth-cscs) **Swiss National Supercomputing Center (CSCS)** 
+1. [@NeuralEnsemble](https://github.com/NeuralEnsemble) 
+1. [@autonomio](https://github.com/autonomio) **Autonomio** Machine Intelligence Workbench
+1. [@tcpcloud](https://github.com/tcpcloud) **tcp cloud** 
+1. [@cesium-ml](https://github.com/cesium-ml) 
+1. [@ninja-ide](https://github.com/ninja-ide) **ninja-ide** 
+1. [@arfc](https://github.com/arfc) **Advanced Reactors and Fuel Cycles** A research group focused on modeling and simulation of advanced nuclear reactors and fuel cycles. 
+1. [@CCExtractor](https://github.com/CCExtractor) **CCExtractor Development** 
+1. [@GoldenCheetah](https://github.com/GoldenCheetah) **Golden Cheetah Open Source Project** 
+1. [@Code-Institute-Org](https://github.com/Code-Institute-Org) **Code Institute** 
+1. [@4Quant](https://github.com/4Quant) **4Quant** From images to insight: Helping you make sense of complex imaging data
+1. [@gwastro](https://github.com/gwastro) **Gravitational-wave Astronomy** Python Software for Gravitational-wave Astronomy
+1. [@Schlumberger](https://github.com/Schlumberger) **Schlumberger** Schlumberger Software Technology
+1. [@PlasmaPy](https://github.com/PlasmaPy) **PlasmaPy** PlasmaPy will be a community developed package for plasma physics
+1. [@gwpy](https://github.com/gwpy) **GWpy** Python Software for Studying Data from Gravitational-Wave Detectors
+1. [@incf-nidash](https://github.com/incf-nidash) **INCF-NIDASH** INCF Neuroimaging Data Sharing Group
+1. [@scikit-optimize](https://github.com/scikit-optimize) 
+1. [@OGGM](https://github.com/OGGM) **Open Global Glacier Model** 
+1. [@zarr-developers](https://github.com/zarr-developers) **Zarr Developers** Contributors to the Zarr open source project.
+1. [@systemslab](https://github.com/systemslab) **Systems Research Lab at UC Santa Cruz** 
+1. [@yeatmanlab](https://github.com/yeatmanlab) **Yeatman Lab** Brain Development & Education Lab
+1. [@CosmiQ](https://github.com/CosmiQ) 
+1. [@4QuantOSS](https://github.com/4QuantOSS) **4Quant Open Source** Open Source Software from 4Quant
+1. [@MPAS-Dev](https://github.com/MPAS-Dev) 
+1. [@cggh](https://github.com/cggh) **Centre for Genomics and Global Health** 
+1. [@odlgroup](https://github.com/odlgroup) **ODL Development Group** 
+1. [@boutproject](https://github.com/boutproject) 
+1. [@paris-saclay-cds](https://github.com/paris-saclay-cds) **Paris-Saclay Center for Data Science** 
+1. [@StingraySoftware](https://github.com/StingraySoftware) **Stingray** Next-generation spectral-timing software for astronomy applications and beyond.
+1. [@ActiveWebsite](https://github.com/ActiveWebsite) **Booj** Be Original Or Jealous
+1. [@uwcirg](https://github.com/uwcirg) **University of Washington Clinical Informatics Research Group** 
+1. [@casacore](https://github.com/casacore) 
+1. [@appeler](https://github.com/appeler) **appeler** Making sense of names.
+1. [@rootio](https://github.com/rootio) **rootio** a loosely-integrated, content-agnostic “solution stack” for peer-oriented radio networks
+1. [@ucsd-ets](https://github.com/ucsd-ets) **UC San Diego ITS/Educational Technology Services** Instructional/Classroom Use
+1. [@pypr](https://github.com/pypr) **Python Particle methods Research** Research group at IIT Bombay working on Particle methods
+1. [@pandas-ml](https://github.com/pandas-ml) 
+1. [@HTML-as-programming-language](https://github.com/HTML-as-programming-language) 
+1. [@NASA-Planetary-Science](https://github.com/NASA-Planetary-Science) 
+1. [@Komtet](https://github.com/Komtet) 
+1. [@phi-grib](https://github.com/phi-grib) **Phi GRIB** PharmacoInformatics laboratory at GRIB (UPF)
+1. [@Spoken-tutorial](https://github.com/Spoken-tutorial) 
+1. [@deNBI](https://github.com/deNBI) **German Network for Bioinformatics Infrastructure** 
+1. [@cms-tau-pog](https://github.com/cms-tau-pog) **CMS tau ID developers** 
+1. [@Dwarf-Community](https://github.com/Dwarf-Community) **Dwarf Community** The community behind Dwarf, the Discord Web Application Rendering Framework
+1. [@Geeked-Out-Solutions](https://github.com/Geeked-Out-Solutions) **Geeked Out Solutions** Focusing on geeking out houses and other parts of daily lives.  Code to assist in that process.
+1. [@cta-sst-1m](https://github.com/cta-sst-1m) 
+1. [@Dog-Face-Development](https://github.com/Dog-Face-Development) **Dog Face Development Co.** 
+1. [@popperized](https://github.com/popperized) **Popperized Repos** A list of repositories that follow the popper convention.
+1. [@napari](https://github.com/napari) 
+1. [@workmarket](https://github.com/workmarket) **WorkMarket** Your OS for work
+1. [@chestrays](https://github.com/chestrays) 
+1. [@geosensing](https://github.com/geosensing) **Geosensing** Making it easier to collect and analyze geographically distributed data
+1. [@CiviWiki](https://github.com/CiviWiki) **CiviWiki.org** 
+1. [@monashmicroimaging](https://github.com/monashmicroimaging) **Monash Micro Imaging** 
+1. [@OCESS](https://github.com/OCESS) **OCE Spacesim** The Ottawa-Carleton Educational Space Simulation, check out our wiki: http://wiki.spacesim.org
+1. [@astrohr](https://github.com/astrohr) 
+1. [@morse-talk](https://github.com/morse-talk) 
+1. [@fury-gl](https://github.com/fury-gl) 
+1. [@scikit-cycling](https://github.com/scikit-cycling) 
+1. [@cgq-qgc](https://github.com/cgq-qgc) **Centre Géoscientifique de Québec** 
+1. [@Gravity-Spy](https://github.com/Gravity-Spy) 
+1. [@Daltix](https://github.com/Daltix) **Daltix** Beyond Data
+1. [@uniculture](https://github.com/uniculture) 
+1. [@telebotter](https://github.com/telebotter) **telebotter** We are a group of hobby programmers, who want to create some more or less usefull telegram bots.
+1. [@inform-health-informatics](https://github.com/inform-health-informatics) **Inform Health Informatics** Project management for UCLH Critical Care
+1. [@snoringninja](https://github.com/snoringninja) **Snoring Ninja** Group of friends who program things for fun.
+1. [@X-Pypeline](https://github.com/X-Pypeline) 
+1. [@WesternFriend](https://github.com/WesternFriend) **Western Friend** Publisher for Quakers in the western U.S.
+1. [@Draup-Zinnov](https://github.com/Draup-Zinnov) **Draup** Open sourced internal tools from the technology team of Draup
+1. [@DeMarcoLab](https://github.com/DeMarcoLab) 
+1. [@TCGGroup](https://github.com/TCGGroup) 
+1. [@kwoc](https://github.com/kwoc) **Kharagpur Winter of Code ** 
+1. [@ping-me-website](https://github.com/ping-me-website) 
+1. [@KanaoReeves](https://github.com/KanaoReeves) 
+1. [@sdycgtgz-python](https://github.com/sdycgtgz-python) 
+1. [@grizli-project](https://github.com/grizli-project) **grizli-project** The Grizli Project
+1. [@HackerValleyTeam](https://github.com/HackerValleyTeam) 
+1. [@skope-rules](https://github.com/skope-rules) **skope-rules** 
+1. [@calipsa](https://github.com/calipsa) **Calipsa** 
+1. [@NEI-modeling](https://github.com/NEI-modeling) **Non-equilibrium ionization modeling** This organization will contain codes that will model non-equilibrium ionization plasmas.  These codes may be absorbed into another project at some point.
+1. [@DASCap](https://github.com/DASCap) 
+1. [@asoreco](https://github.com/asoreco) **Asoreco NV** 
+1. [@nFusz](https://github.com/nFusz) 
 
 # Users
 
