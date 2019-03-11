@@ -115,8 +115,9 @@
 # Users
 
 1. [@xhochy](https://github.com/xhochy) **Uwe L. Korn**
-1. [@scls19fr](https://github.com/scls19fr) 1. [@daviddavis](https://github.com/daviddavis) **David Davis**
+1. [@daviddavis](https://github.com/daviddavis) **David Davis**
 1. [@rasbt](https://github.com/rasbt) **Sebastian Raschka**
+1. [@scls19fr](https://github.com/scls19fr) 
 1. [@mozillazg](https://github.com/mozillazg) **Huang Huang**
 1. [@myles](https://github.com/myles) **Myles Braithwaite**
 1. [@rochacbruno](https://github.com/rochacbruno) **Bruno Rocha**
