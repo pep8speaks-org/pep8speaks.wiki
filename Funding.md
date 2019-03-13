@@ -4,7 +4,7 @@
 
 Maintainers of Python projects have a difficult time reviewing Pull Requests by new contributors who may not be aware of the code style. This project makes reviewing Pull Requests a little bit easier by creating a comment on the Pull Request mentioning code style issues.
 
-Code Style is important. It improves readability, prevents potential bugs (code smells) and invites lowers the barrier a little bit for new contributors. The project is designed to be helpful to the maintainers of Python projects which receive code contributions.
+Code Style is important. It improves readability, prevents potential bugs (code smells) and lowers the barrier for new contributors a little bit. The project is designed to be helpful to the maintainers of Python projects which receive code contributions.
 
 PEP 8 Speaks was launched in early 2017. The project is constantly under development with addition and modification of features. Users report back with suggestions and feature-requests which helps in shaping the future of the project. Check out the list of open issues on GitHub to understand where this project is headed and the list of closed issues to see how it has evolved.
 
