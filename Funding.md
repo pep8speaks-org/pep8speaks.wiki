@@ -95,7 +95,7 @@ Here are some relevant statistics -
 
 [![https://opencollective.com/pep8speaks/](https://opencollective.com/pep8speaks/tiers/backer.svg?avatarHeight=36)](https://opencollective.com/pep8speaks)
 
-US based non profit (501c6) is a host and makes it easy for companies to support the project. Funds donated via OpenCollective are managed with transparent expenses and will be used for the expenses for the hosting services. Read more about [Open Collective](https://opencollective.com/opensourcecollective).
+Open Collective is a US based non profit (501c6) host and makes it easy for companies to support the project. Funds donated via OpenCollective are managed with transparent expenses and will be used for the expenses for the hosting services. Read more about [Open Collective](https://opencollective.com/opensourcecollective).
 
 ### 2. Liberapay
 
