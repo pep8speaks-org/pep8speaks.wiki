@@ -1,6 +1,6 @@
 # Case for funding
 
-This page describes in detail why PEP 8 Speaks needs financial support and how donations can be made. Huge shoutout to [opensource.guide](https://opensource.guide/getting-paid/) and [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand) for being the detailed resources I needed to write this. I will highly appreciate your suggestions and inputs on this document. You can reach me on email at himanshu@orkohunter
+This page describes in detail why PEP 8 Speaks needs financial support and how donations can be made. Huge shoutout to [opensource.guide](https://opensource.guide/getting-paid/) and [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand) for being the detailed resources I needed to write this. I will highly appreciate your suggestions and inputs on this document. You can reach me on email at himanshu@orkohunter.net
 
 # Impact
 
@@ -34,54 +34,102 @@ Minimum funds required for hosting this project is $7 per month.
 
 ### Popular users
 
-- *Pandas*
-  - Powerful data manipulation tools for Python
-  - Link(s)
-    - https://github.com/pandas-dev/pandas
-  - Statistics - https://github.com/pandas-dev/pandas/network/dependents
-- *Scikit Learn Contrib*
-  - High quality scikit-learn compatible projects
-  - Links(s)
-    - https://github.com/scikit-learn-contrib/imbalanced-learn
-    - https://github.com/scikit-learn-contrib/hdbscan
-- *Spyder IDE*
-  - The Scientific Python Development Environment
-  - Links(s)
-    - https://github.com/spyder-ide/spyder
-    - https://www.spyder-ide.org/
-- *Scikit Image*
-  - Image Processing library in Python
-  - Link(s)
-    - https://github.com/scikit-image/scikit-image
-    - https://scikit-image.org/
-- *xarray (PyData)*
-  - N-D labeled arrays and datasets in Python
-  - Links(s)
-    - https://github.com/pydata/xarray
-    - https://pydata.org
-- *Astronomy organizations in Python*
-  - Organizations
-    - Astroquery (AstroPy)
-    - Space Telescope Science Institute - Operated by AURA for NASA
-    - SunPy - Python for Solar Physics
-    - StingraySoftware - X-Ray Spectral Timing Made Easy
-    - Gravitational-wave Astronomy - Python Software for Gravitational-wave Astronomy
-  - Link(s)
-    - https://github.com/astropy/astroquery
-    - https://github.com/spacetelescope
-    - https://github.com/sunpy
-    - https://github.com/StingraySoftware
-    - https://github.com/gwastro
-- *Sebastian Raschka*
-  - Author of "Python Machine Learning." Machine Learning researcher & open source contributor. Asst. Prof. of Statistics @ UW-Madison.
-  - Link(s)
-    - https://github.com/rasbt
-    - https://twitter.com/rasbt/status/833371681456582657
-- *Mycroft AI*
-  - An Open Source Artificial Intelligence for Everyone
-  - Link(s)
-    - https://github.com/MycroftAI/mycroft-core
-    - https://mycroft.ai
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Link(s)</th>
+  </tr>
+  <tr>
+    <td>Pandas</td>
+    <td>Powerful data manipulation tools for Python</td>
+    <td>
+		<ul>
+			<li><a href="https://github.com/pandas-dev/pandas">github.com/pandas-dev/pandas</a></li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td>Scikit Learn Contrib</td>
+    <td>High quality scikit-learn compatible projects</td>
+    <td>
+		<ul>
+			<li><a href="https://github.com/scikit-learn-contrib/imbalanced-learn">github.com/scikit-learn-contrib/imbalanced-learn</a></li>
+			<li><a href="https://github.com/scikit-learn-contrib/hdbscan">github.com/scikit-learn-contrib/hdbscan</a></li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td>Spyder IDE</td>
+    <td>The Scientific Python Development Environment</td>
+    <td>
+		<ul>
+			<li><a href="https://github.com/spyder-ide/spyder">github.com/spyder-ide/spyder</a></li>
+			<li><a href="https://www.spyder-ide.org">www.spyder-ide.org</a></li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td>Scikit Image</td>
+    <td>Image Processing library in Python</td>
+    <td>
+		<ul>
+			<li><a href="https://github.com/scikit-image/scikit-image">github.com/scikit-image/scikit-image</a></li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td>xarray (PyData)</td>
+    <td>N-D labeled arrays and datasets in Python</td>
+    <td>
+		<ul>
+			<li><a href="https://github.com/pydata/xarray">github.com/pydata/xarray</a></li>
+			<li><a href="https://pydata.org">pydata.org</a></li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td>Astronomy organizations in Python</td>
+    <td>
+		<ul>
+			<li>Astroquery (AstroPy)</li>
+			<li>Space Telescope Science Institute - Operated by AURA for NASA</li>
+		    <li>SunPy - Python for Solar Physics</li>
+		    <li>StingraySoftware - X-Ray Spectral Timing Made Easy</li>
+			<li>Gravitational-wave Astronomy - Python Software for Gravitational-wave Astronomy</li>
+		</ul>
+	</td>
+    <td>
+		<ul>
+			<li><a href="https://github.com/astropy/astroquery">github.com/astropy/astroquery</a></li>
+			<li><a href="https://github.com/spacetelescope">github.com/spacetelescope</a></li>
+			<li><a href="https://github.com/sunpy">github.com/sunpy</a></li>
+			<li><a href="https://github.com/StingraySoftware">github.com/StingraySoftware</a></li>
+			<li><a href="https://github.com/gwastro">github.com/gwastro</a></li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td>Sebastian Raschka</td>
+    <td>Author of "Python Machine Learning." Machine Learning researcher &amp; open source contributor. Asst. Prof. of Statistics @ UW-Madison.</td>
+    <td>
+		<ul>
+			<li><a href="https://github.com/rasbt">github.com/rasbt</a></li>
+			<li><a href="https://twitter.com/rasbt/status/833371681456582657">https://twitter.com/rasbt/status/833371681456582657</a></li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td>Mycroft AI</td>
+    <td>An Open Source Artificial Intelligence for Everyone</td>
+    <td>
+		<ul>
+			<li><a href="https://github.com/MycroftAI/mycroft-core">github.com/MycroftAI/mycroft-core</a></li>
+			<li><a href="https://mycroft.ai">mycroft.ai</a></li>
+		</ul>
+	</td>
+  </tr>
+</table>
 
 [See the complete list of organizations and users.](https://github.com/OrkoHunter/pep8speaks/wiki/List-of-users-and-orgs)
 
