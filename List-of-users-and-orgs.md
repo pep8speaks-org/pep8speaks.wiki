@@ -116,7 +116,7 @@
 |110|[@asoreco](https://github.com/asoreco)                                             |**Asoreco NV**                                                  |                                                                             |
 |111|[@nFusz](https://github.com/nFusz)                                                 |                                                                |                                                                             |
 
-# Users
+# Individual maintainers
 
 1. [@xhochy](https://github.com/xhochy) **Uwe L. Korn**
 1. [@daviddavis](https://github.com/daviddavis) **David Davis**
