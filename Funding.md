@@ -91,22 +91,18 @@ Here are some relevant statistics -
 
 ## How to pay?
 
-### Open Collective
+### 1. Open Collective
 
-*[https://opencollective.com/pep8speaks](https://opencollective.com/pep8speaks)*
+[![https://opencollective.com/pep8speaks/](https://opencollective.com/pep8speaks/tiers/backer.svg?avatarHeight=36)](https://opencollective.com/pep8speaks)
 
 US based non profit (501c6) is a host and makes it easy for companies to support the project. Funds donated via OpenCollective are managed with transparent expenses and will be used for the expenses for the hosting services. Read more about [Open Collective](https://opencollective.com/opensourcecollective).
 
-### Librepay
+### 2. Liberapay
 
-* [https://liberapay.com/OrkoHunter](https://liberapay.com/OrkoHunter)
+[![Donate](https://img.shields.io/liberapay/receives/OrkoHunter.svg?logo=liberapay)](https://liberapay.com/OrkoHunter)
 
-### Paypal
+### 3. Paypal
 
-*[https://www.paypal.me/orkohunter](https://www.paypal.me/orkohunter)*
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.me/orkohunter)
 
-You can also make a one-time payment to me at Paypal. Please email after the payment at himanshu@orkohunter.net with your or your company’s details to be put up on Project pages and websites.
-
-### Flattr
-
-[https://flattr.com/@OrkoHunter](https://flattr.com/@OrkoHunter)
+Please email after the payment at himanshu@orkohunter.net with your or your company’s details to be put up on Project pages and websites.
