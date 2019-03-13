@@ -1,6 +1,6 @@
 # Case for funding
 
-This page describes in detail why PEP 8 Speaks needs financial support and how donations can be made. Huge shoutout to [opensource.guide](https://opensource.guide/getting-paid/) and [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand) for being the detailed resources I needed to write this. I will highly appreciate your suggestions and inputs on this document. You can reach me on email.
+This page describes in detail why PEP 8 Speaks needs financial support and how donations can be made. Huge shoutout to [opensource.guide](https://opensource.guide/getting-paid/) and [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand) for being the detailed resources I needed to write this. I will highly appreciate your suggestions and inputs on this document. You can reach me on email at himanshu@orkohunter
 
 # Impact
 
@@ -134,4 +134,4 @@ $84 per year. This will cover all the hosting costs for one year. You will get y
 
 ---
 
-Personal note: This is my first time asking for financial support for an Open Source project and I am interested in doing this experiment. I highly appreciate and await all your suggestions/comments/feedback. You can email me at himanshu@orkohunter.net or [@OrkoHunter](https://twitter.com/OrkoHunter) on Twitter.
+Personal note: This is my first time asking for financial support for an Open Source project and I am very interested in doing this experiment. I highly appreciate and await all your suggestions/comments/feedback. You can email me at himanshu@orkohunter.net or [@OrkoHunter](https://twitter.com/OrkoHunter) on Twitter.
