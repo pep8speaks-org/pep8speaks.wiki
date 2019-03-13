@@ -99,8 +99,7 @@ US based non profit (501c6) is a host and makes it easy for companies to support
 
 ### Librepay
 
-[https://liberapay.com/OrkoHunter](https://liberapay.com/OrkoHunter)
-[https://liberapay.com/OrkoHunter/widgets](https://liberapay.com/OrkoHunter/widgets)
+* [https://liberapay.com/OrkoHunter](https://liberapay.com/OrkoHunter)
 
 ### Paypal
 
