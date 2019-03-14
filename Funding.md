@@ -174,7 +174,7 @@ All dollars matter. Contribute $2 or more and get your Name and Link to your sit
 
 ## 2. Silver Sponsor
 
-$2 per month. You will get your Logo, Name, and Link to your site in the [Project README](https://github.com/orkohunter/pep8seapks) and the [project website](https://pep8seapks.com).
+$3 per month. You will get your Logo, Name, and Link to your site in the [Project README](https://github.com/orkohunter/pep8seapks) and the [project website](https://pep8seapks.com).
 
 ## 3. Gold Sponsor
 
