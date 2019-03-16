@@ -170,15 +170,15 @@ Please email after the payment at himanshu@orkohunter.net with your or your comp
 
 ## 1. Backer
 
-All dollars matter. Contribute $2 or more and get your Name and Link to your site in the [Project README](https://github.com/orkohunter/pep8seapks) and the [project website](https://pep8seapks.com).
+All dollars matter. Contribute $2 or more and get your Name and Link to your site in the [Project README](https://github.com/orkohunter/pep8speaks) and the [project website](https://pep8speaks.com).
 
 ## 2. Silver Sponsor
 
-$3 per month. You will get your Logo, Name, and Link to your site in the [Project README](https://github.com/orkohunter/pep8seapks) and the [project website](https://pep8seapks.com).
+$3 per month. You will get your Logo, Name, and Link to your site in the [Project README](https://github.com/orkohunter/pep8speaks) and the [project website](https://pep8speaks.com).
 
 ## 3. Gold Sponsor
 
-$84 per year. This will cover all the hosting costs for one year. You will get your Logo, Name, and Link to your site in the [Project README](https://github.com/orkohunter/pep8seapks) and the [project website](https://pep8seapks.com). Your info will be added in [@pep8speaks](https://github.com/pep8speaks)'s GitHub bio.
+$84 per year. This will cover all the hosting costs for one year. You will get your Logo, Name, and Link to your site in the [Project README](https://github.com/orkohunter/pep8speaks) and the [project website](https://pep8speaks.com). Your info will be added in [@pep8speaks](https://github.com/pep8speaks)'s GitHub bio.
 
 ---
 
