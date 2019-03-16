@@ -1,6 +1,6 @@
 # Case for funding
 
-This page describes in detail why PEP 8 Speaks needs financial support and how donations can be made. Huge shoutout to [opensource.guide](https://opensource.guide/getting-paid/) and [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand) for being the detailed resources I needed to write this. I will highly appreciate your suggestions and inputs on this document. You can reach me on email at himanshu@orkohunter.net
+This page describes in detail why PEP 8 Speaks needs financial support and how donations can be made. Huge shoutout to [opensource.guide](https://opensource.guide/getting-paid/) and [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand) for being the detailed resources I needed to write this. I will highly appreciate your suggestions and inputs on this document. You can reach me on email at himanshu@orkohunter.net or [message me on Twitter](https://twitter.com/OrkoHunter).
 
 # Impact
 
@@ -150,6 +150,8 @@ Here are some relevant statistics -
 
 > Does the funder have any requirements around disbursal? For example, you may need to be a nonprofit or have a nonprofit fiscal sponsor. Or perhaps the funds must be given to an individual contractor rather than an organization. These requirements vary between funders, so be sure to do your research beforehand.
 
+*If you are an organization or for profit corporation and you you need a donation receipt to do taxes, please use the Open Collective option. If you are an individual Liberapay/Paypal is the easiest option.*
+
 ## 1. Open Collective
 
 [![https://opencollective.com/pep8speaks/](https://opencollective.com/pep8speaks/tiers/backer.svg?avatarHeight=36)](https://opencollective.com/pep8speaks)
@@ -182,4 +184,4 @@ $84 per year. This will cover all the hosting costs for one year. You will get y
 
 ---
 
-Personal note: This is my first time asking for financial support for an Open Source project and I am very interested in doing this experiment. I highly appreciate and await all your suggestions/comments/feedback. You can email me at himanshu@orkohunter.net or [@OrkoHunter](https://twitter.com/OrkoHunter) on Twitter.
+Personal note: This is my first time asking for financial support for an Open Source project and I am very interested in doing this experiment. I highly appreciate and await all your suggestions/comments/feedback. You can reach me on email at himanshu@orkohunter.net or [message me on Twitter](https://twitter.com/OrkoHunter).
