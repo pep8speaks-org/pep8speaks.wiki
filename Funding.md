@@ -1,11 +1,14 @@
+# Case for funding
+
+This page describes in detail why PEP 8 Speaks needs financial support and how donations can be made. Huge shoutout to [opensource.guide](https://opensource.guide/getting-paid/) and [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand) for being the detailed resources I needed to write this. I will highly appreciate your suggestions and inputs on this document. You can reach me on email at himanshu@orkohunter.net or [message me on Twitter](https://twitter.com/OrkoHunter).
+
 Table of Contents
 =================
 
-   * [Case for funding](#case-for-funding)
    * [Impact](#impact)
    * [Use of funds](#use-of-funds)
    * [Traction](#traction)
-         * [Popular users](#popular-users)
+     * [Popular users](#popular-users)
    * [Value to funder](#value-to-funder)
    * [How to donate?](#how-to-donate)
       * [1. Open Collective](#1-open-collective)
@@ -15,10 +18,6 @@ Table of Contents
       * [1. Backer](#1-backer)
       * [2. Silver Sponsor](#2-silver-sponsor)
       * [3. Gold Sponsor](#3-gold-sponsor)
-
-# Case for funding
-
-This page describes in detail why PEP 8 Speaks needs financial support and how donations can be made. Huge shoutout to [opensource.guide](https://opensource.guide/getting-paid/) and [nayafia/lemonade-stand](https://github.com/nayafia/lemonade-stand) for being the detailed resources I needed to write this. I will highly appreciate your suggestions and inputs on this document. You can reach me on email at himanshu@orkohunter.net or [message me on Twitter](https://twitter.com/OrkoHunter).
 
 # Impact
 
