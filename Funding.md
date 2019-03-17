@@ -133,6 +133,7 @@ Minimum funds required for hosting this project is $7 per month.
 		<ul>
 			<li><a href="https://github.com/rasbt">github.com/rasbt</a></li>
 			<li><a href="https://twitter.com/rasbt/status/833371681456582657">https://twitter.com/rasbt/status/833371681456582657</a></li>
+			<li><a href="https://twitter.com/rasbt/status/1107163095036841984">https://twitter.com/rasbt/status/1107163095036841984</a></li>
 		</ul>
 	</td>
   </tr>
