@@ -174,7 +174,7 @@ Here are some relevant statistics -
 
 [![Donate](https://img.shields.io/liberapay/receives/OrkoHunter.svg?logo=liberapay)](https://liberapay.com/OrkoHunter)
 
-Liberpay takes a 10% charge when it deposits the fund to paypal. So, I prefer PayPal over Liberpay.
+Liberapay takes a 10% charge when it deposits the fund to paypal. So, I prefer PayPal over Liberapay.
 
 Please email after the payment at himanshu@orkohunter.net with your or your company’s details to be put up on Project pages and websites.
 
