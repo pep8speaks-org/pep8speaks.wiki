@@ -166,17 +166,15 @@ Here are some relevant statistics -
 
 # How to donate?
 
-> Does the funder have any requirements around disbursal? For example, you may need to be a nonprofit or have a nonprofit fiscal sponsor. Or perhaps the funds must be given to an individual contractor rather than an organization. These requirements vary between funders, so be sure to do your research beforehand.
+## 1. Paypal
 
-*If you are an organization or for profit corporation and you you need a donation receipt to do taxes, please use the Open Collective option. If you are an individual Liberapay/Paypal is the easiest option.*
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.me/orkohunter)
 
-## 1. Liberapay
+## 2. Liberapay
 
 [![Donate](https://img.shields.io/liberapay/receives/OrkoHunter.svg?logo=liberapay)](https://liberapay.com/OrkoHunter)
 
-## 2. Paypal
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.me/orkohunter)
+Liberpay takes a 10% charge when it deposits the fund to paypal. So, I prefer PayPal over Liberpay.
 
 Please email after the payment at himanshu@orkohunter.net with your or your company’s details to be put up on Project pages and websites.
 
