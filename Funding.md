@@ -170,17 +170,11 @@ Here are some relevant statistics -
 
 *If you are an organization or for profit corporation and you you need a donation receipt to do taxes, please use the Open Collective option. If you are an individual Liberapay/Paypal is the easiest option.*
 
-## 1. Open Collective
-
-[![https://opencollective.com/pep8speaks/](https://opencollective.com/pep8speaks/tiers/backer.svg?avatarHeight=36)](https://opencollective.com/pep8speaks)
-
-Open Collective is a US based non profit (501c6) host and makes it easy for companies to support the project. Funds donated via OpenCollective are managed with transparent expenses and will be used for the expenses for the hosting services. Read more about [Open Collective](https://opencollective.com/opensourcecollective).
-
-## 2. Liberapay
+## 1. Liberapay
 
 [![Donate](https://img.shields.io/liberapay/receives/OrkoHunter.svg?logo=liberapay)](https://liberapay.com/OrkoHunter)
 
-## 3. Paypal
+## 2. Paypal
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.me/orkohunter)
 
