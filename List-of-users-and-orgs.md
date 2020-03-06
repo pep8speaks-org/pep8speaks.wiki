@@ -300,7 +300,7 @@ _Last updated : March 7, 2020_
 |[@skope-rules](https://github.com/skope-rules)                                  |**skope-rules**                                                 |                                                                                                                                                                |
 |[@HackerValleyTeam](https://github.com/HackerValleyTeam)                        |                                                                |                                                                                                                                                                |
 |[@sdycgtgz-python](https://github.com/sdycgtgz-python)                          |                                                                |                                                                                                                                                                |
-                                                      |
+
 
 # Individual maintainers
 
