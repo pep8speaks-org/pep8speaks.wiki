@@ -293,3 +293,5 @@
 1. [@roshanok](https://github.com/roshanok)
 1. [@Aibono](https://github.com/Aibono) **Bharath Kotha**
 1. [@fakealrightjones](https://github.com/fakealrightjones) 
+
+Self Note: There is a script to generate this inside `Dropbox/Notebooks`.
