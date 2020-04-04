@@ -1,4 +1,4 @@
-[List of projects](https://github.com/pep8speaks?direction=desc&sort=stars&tab=stars) : 4.8k
+[List of projects](https://github.com/pep8speaks?direction=desc&sort=stars&tab=stars) : 5000+
 
 _Last updated : March 7, 2020_
 
