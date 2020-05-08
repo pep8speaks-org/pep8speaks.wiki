@@ -34,7 +34,7 @@ Congratulations on deploying your new app ! The url of the app is https://{youra
  - Set Content type to `application/json`
  - In the `Secret` field, use the same secret you used while deploying the app on Heroku as the environment variable `GITHUB_PAYLOAD_SECRET`
  - In the events, `Let me select individual events.`
- - Select `Pull Request`, `Pull request review` and `Pull request review comment` and deselect `Push` event.
+ - Select `Pull Request` and `Issue Comment` and deselect `Push` event.
  - Click `Add webhook`
  - You're good to go !
 
