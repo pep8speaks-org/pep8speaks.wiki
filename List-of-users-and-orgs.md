@@ -995,4 +995,4 @@ _Last updated : March 7, 2020_
 1. [@datennutzung](https://github.com/datennutzung) **Miron Gertis**
 1. [@fakealrightjones](https://github.com/fakealrightjones) 
 
-Self Note: There is a script to generate this inside `Dropbox/Notebooks`.
+Self Note: There is a script to generate this inside `Google Drive/Notebooks`.
