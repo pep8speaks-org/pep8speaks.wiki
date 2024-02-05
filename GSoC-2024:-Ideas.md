@@ -88,7 +88,7 @@ Why It's Important
 
 Related issues are: [#2](https://github.com/pep8speaks-org/pep8speaks.org/issues/2) [#3](https://github.com/pep8speaks-org/pep8speaks.org/issues/3) [#5](https://github.com/pep8speaks-org/pep8speaks.org/issues/5)
 
-* Skills: HTML, CSS, Javascript, React, and Config Management are highly beneficial.
+* Skills: HTML, CSS, Javascript, React, Python, [pep8 style guide](https://peps.python.org/pep-0008/), and Config Management are highly beneficial.
 * Difficulty: Easy
 * Project length: 150 hour
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
