@@ -51,7 +51,7 @@ Why it's Important:
 Related issues are: [#221](https://github.com/pep8speaks-org/pep8speaks/issues/221)
 
 * Skills: Shell, Python, familiarity with [flask](https://flask.palletsprojects.com/en/3.0.x/), [pep8 style guide](https://peps.python.org/pep-0008/) and GitLab API for integration are highly beneficial.
-* Difficulty: Medium
+* Difficulty: Hard
 * Project length: 350 hour
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
 
@@ -70,7 +70,7 @@ Why It's Important
 Related issues are: [#222](https://github.com/pep8speaks-org/pep8speaks/issues/222) [#121](https://github.com/pep8speaks-org/pep8speaks/issues/121)
 
 * Skills: Shell, Python, familiarity with [flask](https://flask.palletsprojects.com/en/3.0.x/), [pep8 style guide](https://peps.python.org/pep-0008/) and Ruff API for integration and Config Management are highly beneficial.
-* Difficulty: Hard
+* Difficulty: Medium
 * Project length: 350 hour
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526)), Akshat Sharma ([@akshatcoder-hash](https://github.com/akshatcoder-hash))
 
