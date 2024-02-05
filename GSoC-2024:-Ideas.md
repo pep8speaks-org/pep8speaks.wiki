@@ -22,9 +22,6 @@ pep8speaks is an open-source project aimed at enhancing code quality and style a
 
 # Getting started:
 
-* [Getting started guide for GSoC contributors](https://github.com/intel/cve-bin-tool/wiki/Getting-Started-(for-GSoC-students))
-     (cut and pasted below)
-
 It can be really overwhelming figuring out how to start a new project, so here are some steps we recommend:
 
 # Contact
@@ -76,3 +73,22 @@ Related issues are: [#222](https://github.com/pep8speaks-org/pep8speaks/issues/2
 * Difficulty: Hard
 * Project length: 350 hour
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526)), Akshat Sharma ([@akshatcoder-hash](https://github.com/akshatcoder-hash))
+
+## 3. pep8speaks Website Enhancement and Configuration Editor
+
+We propose enhancing the pep8speaks website to improve its overall design and functionality. Additionally, we aim to introduce a simple configuration editor on the website, allowing users to quickly add and customize all the sections of the configuration needed for their projects.
+
+Proposed Changes
+1. **Website Enhancement:** Improve the user interface, navigation, and overall design of the pep8speaks website for a more modern and user-friendly experience.
+2. **Simple Configuration Editor:** Implement a straightforward configuration editor on the website. This editor should provide an easy-to-use interface for users to add and customize various sections of the configuration for their specific projects.
+
+Why It's Important
+- **User-Friendly Configuration:** The addition of a simple configuration editor streamlines the process, making it more accessible for users to customize configurations without the need for extensive technical knowledge.
+- **Enhanced Website Experience:** Improving the website design and functionality contributes to a positive overall user experience and encourages greater engagement with the pep8speaks tool.
+
+Related issues are: [#2](https://github.com/pep8speaks-org/pep8speaks.org/issues/2) [#3](https://github.com/pep8speaks-org/pep8speaks.org/issues/3) [#5](https://github.com/pep8speaks-org/pep8speaks.org/issues/5)
+
+* Skills: HTML, CSS, Javascript, React, and Config Management are highly beneficial.
+* Difficulty: Easy
+* Project length: 150 hour
+* Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
