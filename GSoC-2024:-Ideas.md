@@ -92,3 +92,7 @@ Related issues are: [#2](https://github.com/pep8speaks-org/pep8speaks.org/issues
 * Difficulty: Easy
 * Project length: 150 hour
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
+
+***
+
+We welcome all additional proposals, or ideas. Contact the [suborg-admin here](mailto:itskanishkp.py@gmail.com).
