@@ -24,6 +24,24 @@ pep8speaks is an open-source project aimed at enhancing code quality and style a
 
 It can be really overwhelming figuring out how to start a new project, so here are some steps we recommend:
 
+* To set up the project locally and test it you can follow the [setup guide](https://github.com/pep8speaks-org/pep8speaks/wiki/Instructions-to-deploy-a-fork).
+
+**Some potential first contributions:**
+
+1. **File issues**. You might encounter a bug or something confusing in the project or documentation. Let us know if you do!
+2. **Write a new test**. This can be your first contribution!
+3. **Try fixing a bug**. We have a few flagged as "[good first issue](https://github.com/pep8speaks-org/pep8speaks/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)".
+
+We expect prospective GSoC students to have made at least one code contribution if they want their application to be considered, so now's a good time to get that going! You can ask for as much help as you need.
+
+**After your first contribution:**
+
+If you want to keep practicing once you've got a first commit under your belt, here's some other stuff you could try:
+
+1. Try working on [any other issue that we have filed](https://github.com/pep8speaks-org/pep8speaks/issues).
+2. **Help review pull requests**: if you see someone new who's struggling with fixing linter errors or failed tests, you can help out!
+3. **Help answer questions on issues**. There's a lot of people asking "how do I get started on this?" right now -- if no one's answered, maybe see if you can?
+
 # Contact
 1. Ask about the GSoC tagged issues!
 2. We have a [chat server on Matrix](https://matrix.to/#/#pep8-speaks:matrix.org). That allows for "live" chat but no one's actually sitting there 24/7 so you should expect to post your question and get an answer hours later when someone sees it.
