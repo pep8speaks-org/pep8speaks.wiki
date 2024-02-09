@@ -34,12 +34,17 @@ Here is a list of projects we think are interesting and can be managed within th
 
 ## 1. Extend pep8speaks Usage to GitLab
 
-The goal of this project is to extend the functionality of pep8speaks, a Python code-style enforcement tool, to seamlessly integrate with GitLab repositories. Currently tailored for GitHub, this enhancement aims to empower developers using GitLab with automated code-style feedback directly within merge requests and commits.
+This project aims to bridge the gap between pep8speaks, a Python code style checker, and GitLab, one of the leading platforms for code hosting and collaboration. By integrating pep8speaks with GitLab, we intend to provide automated PEP 8 compliance feedback directly within GitLab merge requests and commits, facilitating a seamless code review process that ensures adherence to coding standards.
+
+Currently, pep8speaks is limited to GitHub, leaving a significant portion of the developer community on GitLab without access to this valuable tool for maintaining code quality. This project seeks to extend pep8speaks' capabilities to GitLab, addressing the need for automated code style checks within the GitLab workflow and promoting coding best practices across platforms.
 
 Proposed Changes:
 
-* **GitLab Integration:** Implement robust support for GitLab 
-* **Configuration for GitLab:** Introduce customizable options for GitLab to adapt to project requirements and coding standards.
+* **Integration with GitLab Webhooks:** Develop functionality within pep8speaks to listen and respond to webhooks from GitLab, enabling real-time code style feedback during the code review process.
+ 
+* **Customizable pep8speaks Configuration:** By using .pep8speaks.yml for both GitHub and GitLab, we streamline the user experience, making it easier for developers to adopt pep8speaks across different platforms.
+
+* **Automated Feedback in Merge Requests:** Design a system for automatically posting comments on merge requests in GitLab with details of any PEP 8 violations, mirroring the functionality currently available on GitHub.
 
 Why it's Important:
 
@@ -55,17 +60,20 @@ Related issues are: [#221](https://github.com/pep8speaks-org/pep8speaks/issues/2
 * Project length: 350 hour
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
 
+**Expected Outcome:** Successful implementation of GitLab integration in pep8speaks, demonstrated through the ability to configure the tool in GitLab projects and automated code style feedback in merge requests.
+
 ## 2. Extend Support for Ruff Python Linter and `pyproject.toml` Configuration
 
-We propose enhancing pep8speaks by extending its support for the Ruff Python linter and introducing the capability to write configuration to the `pyproject.toml` file. This addition aims to provide users with the flexibility to utilize Ruff for code analysis and store project-specific configuration in the modern `pyproject.toml` format.
+This project idea aims to broaden the capabilities of pep8speaks by integrating the Ruff Python linter and enabling configuration via the pyproject.toml file. These enhancements will provide users with more flexibility in code analysis and project configuration, aligning with modern Python development practices.
 
 Proposed Changes
-1. **Ruff Python Linter Integration:** Incorporate support for the Ruff Python linter, enabling users to benefit from its advanced code analysis features within the pep8speaks framework.
-2. **pyproject.toml Configuration:** Implement the ability to write configuration options to the `pyproject.toml` file, allowing users to manage project-specific settings in a centralized and standardized manner.
+1. **Ruff Python Linter Integration:** Implement functionality within pep8speaks to use Ruff for code analysis, alongside or as an alternative to existing linters. This involves developing an adapter to interface with Ruff's API and analyze Python code within pep8speaks' workflow.
+2. **pyproject.toml Configuration:** Develop a feature to read and write pep8speaks configuration options within a project's `pyproject.toml` file ( which is currently done with `.pep8speaks.yml` file), offering a standardized and centralized way to manage tool settings.
 
 Why It's Important
-- **Linter Diversity:** Introducing support for Ruff expands the options available to developers, allowing them to choose the linter that best suits their needs.
-- **Modern Configuration Format:** Writing configuration to `pyproject.toml` aligns with modern Python project practices, enhancing maintainability and consistency.
+- **Linter Diversity:** Supporting Ruff as a linter option gives developers the freedom to choose the tool that best fits their project's needs, potentially benefiting from Ruff's performance and feature set.
+
+- **Adherence to Modern Standards:** Utilizing pyproject.toml for configuration streamlines project setup and aligns pep8speaks with contemporary Python project management practices.
 
 Related issues are: [#222](https://github.com/pep8speaks-org/pep8speaks/issues/222) [#121](https://github.com/pep8speaks-org/pep8speaks/issues/121)
 
@@ -74,6 +82,9 @@ Related issues are: [#222](https://github.com/pep8speaks-org/pep8speaks/issues/2
 * Project length: 350 hour
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526)), Akshat Sharma ([@akshatcoder-hash](https://github.com/akshatcoder-hash))
 
+**Expected Outcome:** 
+Integration of the Ruff linter into pep8speaks and support for pyproject.toml configuration, evidenced by the ability for users to select Ruff for code analysis and manage pep8speaks settings in a unified project configuration file.
+### 
 ## 3. pep8speaks Website Enhancement and Configuration Editor
 
 We propose enhancing the pep8speaks website to improve its overall design and functionality. Additionally, we aim to introduce a simple configuration editor on the website, allowing users to quickly add and customize all the sections of the configuration needed for their projects.
