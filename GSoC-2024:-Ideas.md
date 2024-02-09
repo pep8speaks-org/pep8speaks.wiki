@@ -83,7 +83,7 @@ Related issues are: [#222](https://github.com/pep8speaks-org/pep8speaks/issues/2
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526)), Akshat Sharma ([@akshatcoder-hash](https://github.com/akshatcoder-hash))
 
 **Expected Outcome:** 
-Integration of the Ruff linter into pep8speaks and support for pyproject.toml configuration, evidenced by the ability for users to select Ruff for code analysis and manage pep8speaks settings in a unified project configuration file.
+Integration of the Ruff linter into pep8speaks and support for `pyproject.toml` configuration, evidenced by the ability for users to select Ruff for code analysis and manage pep8speaks settings in a unified project configuration file.
 ### 
 ## 3. pep8speaks Website Enhancement and Configuration Editor
 
