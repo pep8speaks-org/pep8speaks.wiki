@@ -104,6 +104,8 @@ Related issues are: [#2](https://github.com/pep8speaks-org/pep8speaks.org/issues
 * Project length: 150 hour
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
 
+
+**Expected Outcome:** The enhancement of the pep8speaks website, coupled with the addition of a simple configuration editor, aims to significantly elevate the user experience and tool engagement.
 ***
 
 We welcome all additional proposals, or ideas. Contact the [suborg-admin here](mailto:itskanishkp.py@gmail.com).
