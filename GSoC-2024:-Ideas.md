@@ -75,7 +75,7 @@ Related issues are: [#221](https://github.com/pep8speaks-org/pep8speaks/issues/2
 
 * Skills: Shell, Python, familiarity with [flask](https://flask.palletsprojects.com/en/3.0.x/), [pep8 style guide](https://peps.python.org/pep-0008/) and GitLab API for integration are highly beneficial.
 * Difficulty: Hard
-* Project length: 350 hour
+* Project length: 350 hours
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
 
 **Expected Outcome:** Successful implementation of GitLab integration in pep8speaks, demonstrated through the ability to configure the tool in GitLab projects and automated code style feedback in merge requests.
@@ -97,7 +97,7 @@ Related issues are: [#222](https://github.com/pep8speaks-org/pep8speaks/issues/2
 
 * Skills: Shell, Python, familiarity with [flask](https://flask.palletsprojects.com/en/3.0.x/), [pep8 style guide](https://peps.python.org/pep-0008/) and Ruff API for integration and Config Management are highly beneficial.
 * Difficulty: Medium
-* Project length: 350 hour
+* Project length: 175 hours
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526)), Akshat Sharma ([@akshatcoder-hash](https://github.com/akshatcoder-hash))
 
 **Expected Outcome:** 
@@ -119,7 +119,8 @@ Related issues are: [#2](https://github.com/pep8speaks-org/pep8speaks.org/issues
 
 * Skills: HTML, CSS, Javascript, React, Python, [pep8 style guide](https://peps.python.org/pep-0008/), and Config Management are highly beneficial.
 * Difficulty: Easy
-* Project length: 150 hour
+* Project length: 90 hours - 175 hours _(It would be possible to do part of this project in a 90 hour project, but we may prefer candidates who have the time to do more assuming similar levels of ability )_
+
 * Potential mentors: Kanishk Pachauri ([@Mr-Sunglasses](https://github.com/Mr-Sunglasses)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
 
 
